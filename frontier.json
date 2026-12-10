@@ -1,0 +1,12 @@
+{
+  "slug": "reno-audit",
+  "nodeId": "reno-audit",
+  "title": "Reno spending audit",
+  "shortLabel": "Reno audit",
+  "question": "Where does Reno's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-reno-audit",
+  "benchmarkToolsSha": null
+}
